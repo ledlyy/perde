@@ -1,0 +1,91 @@
+:root{color-scheme:dark;--red:#5a1216;--deep:#1d0507;--ink:#f7ead3;--mute:#d8bfa4;--gold:#ffc83d;--tq:#3cc6b4;--wood:#7b4322}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+h1,h2{font-family:Alegreya,Georgia,serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,56px)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
+.in{max-width:1180px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+.btn{font:700 16px Rubik,sans-serif;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--gold);color:#2a0a05;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.btn.sm{min-height:44px;font-size:15px;padding:0 16px}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.btn[disabled]{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+
+.bar{position:sticky;top:0;z-index:5;background:rgba(29,5,7,.86);backdrop-filter:blur(8px);border-bottom:1px solid #3b1214}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 22px Alegreya,Georgia,serif}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px #ffb52e}
+
+.hero{background:radial-gradient(90% 80% at 75% 45%,#8a2a1c 0%,var(--red) 40%,var(--deep) 100%);padding:48px 0 64px;position:relative}
+.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:28px;opacity:.14;background:conic-gradient(from 45deg at 50% 50%,var(--gold) 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0) 0 0/28px 28px}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.soon{display:inline-block;margin:0 0 18px;padding:4px 14px;border-radius:99px;background:var(--tq);color:#08201d;font-weight:500;font-size:15px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:36em;margin:18px 0 28px}
+
+.card{background:rgba(20,4,5,.62);border:1px solid #6b3b2c;border-radius:20px;padding:20px;max-width:560px}
+label{display:block;font-size:15px;color:var(--mute);margin:0 0 6px}
+input,select{width:100%;font:16px Rubik,sans-serif;color:var(--ink);background:#2a0b0c;border:1px solid #6b3b2c;border-radius:12px;min-height:48px;padding:0 12px}
+.line{display:flex;gap:10px;flex-wrap:wrap}
+.line input{flex:1 1 220px}
+.line .btn{flex:1 0 auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:16px;color:var(--ink);font-size:15px;line-height:1.45}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin:1px 0 0;accent-color:var(--gold)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.durum{margin:12px 0 0;min-height:1.5em;font-size:15px}
+.durum.ok{color:var(--tq);font-weight:500}
+.durum.hata{color:#ff9b8a}
+.durum.bilgi{color:var(--gold)}
+
+.phone{margin:0;justify-self:center;width:min(100%,330px)}
+.screen{position:relative;aspect-ratio:9/16;border-radius:38px;border:10px solid #120304;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 0 0 1px #3b1214;overflow:hidden;
+ background:radial-gradient(120% 60% at 40% 60%,#8a2a1c 0%,var(--red) 40%,var(--deep) 100%);padding:34px 18px 0}
+.motif{position:absolute;inset:0 0 auto 0;height:22px;opacity:.15;background:conic-gradient(from 45deg at 50% 50%,var(--gold) 25%,transparent 0 50%,var(--gold) 0 75%,transparent 0) 0 0/22px 22px}
+.song{margin:0;font:800 24px/1.05 Alegreya,Georgia,serif}
+.sub{margin:4px 0 0;font-size:13px;color:var(--mute)}
+.now{margin:8px 0 0;display:flex;align-items:baseline;gap:8px;min-height:36px}
+.now b{font:800 32px/1 Alegreya,Georgia,serif;color:var(--gold)}
+.now span{font-size:13px;color:var(--mute)}
+#sap{position:absolute;left:0;right:0;bottom:0;width:100%;height:78%;display:block}
+figcaption{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:var(--mute)}
+
+.steps{background:var(--gold);color:#2a0a05;padding:56px 0}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;gap:6px;border-top:3px solid #2a0a05;padding-top:16px}
+.steps li::before{content:counter(s);font:800 40px/1 Alegreya,Georgia,serif}
+.steps b{font-size:20px}
+
+.oss{background:var(--tq);color:#08201d;padding:48px 0}
+.oss h2{margin-bottom:10px}
+.oss p{margin:0;max-width:40em;font-size:17px}
+.oss-in{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.oss-btn{display:flex;gap:12px;flex-wrap:wrap}
+.oss .btn{background:#08201d;color:var(--tq)}
+.oss .btn.ghost{background:transparent;color:#08201d;border-color:#08201d}
+.faq{padding:64px 0 32px;background:var(--deep)}
+details{border-bottom:1px solid #4a1a1b}
+summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;font-weight:500;font-size:18px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--mute)}
+
+.priv{padding:32px 0 64px}
+.priv h2{font-size:26px;margin-bottom:12px}
+.priv p{margin:0 0 10px;color:var(--mute)}
+.priv b{color:var(--ink);font-weight:500}
+
+footer{border-top:1px solid #3b1214;padding:22px 0;font-size:14px;color:var(--mute)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.flinks{display:flex;gap:18px;flex-wrap:wrap}
+
+@media(max-width:860px){
+ .grid{grid-template-columns:minmax(0,1fr);gap:40px}
+ .phone{width:min(100%,290px)}
+ .steps ol{grid-template-columns:minmax(0,1fr);gap:22px}
+}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
