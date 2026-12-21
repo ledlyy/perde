@@ -21,7 +21,7 @@
 <header class="bar">
   <div class="in">
     <a class="logo" href="#ust"><span class="dot" aria-hidden="true"></span><span data-ad>Perde</span></a>
-    <a class="btn sm" href="#katil">Demo sürüme katıl</a>
+    <nav class="nav"><a class="navl" href="#dene">Dene</a><a class="btn sm" href="#katil">Demo sürüme katıl</a></nav>
   </div>
 </header>
 
@@ -32,6 +32,7 @@
         <p class="soon">iOS ve Android · açık kaynak</p>
         <h1>Türküyü saz sapında nota nota gör.</h1>
         <p class="lead">Perdeler sırayla yanar, tezene sesi çalar. Ezgini gir, dikey videonu kaydet, Reels'e koy. Demo sürüme katıl, indirme bağlantısı e-postana gelsin.</p>
+        <p class="cta2"><a class="btn ghost" href="#dene">Tarayıcıda hemen dene</a><span>30 türkü · 7 çalgı · indirme yok</span></p>
 
         <form id="katil" class="card" name="demo-surum" method="POST" data-netlify="true" netlify-honeypot="_gotcha" novalidate>
           <input type="hidden" name="form-name" value="demo-surum">
@@ -83,6 +84,59 @@
     </div>
   </section>
 
+  <section id="dene" class="dene" tabindex="-1" aria-labelledby="deneBaslik">
+    <div class="in">
+      <header class="dhead" data-reveal>
+        <p class="soon">Web demosu</p>
+        <h2 id="deneBaslik">30 türkü, 7 çalgı. Seç, çal, sapa dokun.</h2>
+        <p class="dlead">Bir türkü seç: notalar çalgının üstünde sırayla yanar, ses tarayıcında çalar. Hızı değiştir ya da perdelere dokunup kendin çal. Telefonda sesi duymak için sessiz modu kapat.</p>
+      </header>
+
+      <div class="dgrid">
+        <div id="dSahne" class="sahne" data-reveal>
+          <div id="dSahneIc" class="sahneic">
+            <div class="ust">
+              <div class="baslik">
+                <h3 id="dAd">Dere Geliyor Dere</h3>
+                <p id="dAlt"></p>
+              </div>
+              <div class="calgi"><img id="dImg" src="img/baglama.webp" alt="Bağlama" width="640" height="540"></div>
+            </div>
+            <div id="dNotaKutu" class="notakutu" aria-live="polite">
+              <b id="dNota">—</b><span id="dNotaEk"></span><span id="dKoma" class="komarozet" hidden>koma perdesi</span>
+            </div>
+            <svg id="dGorsel" class="gorsel" viewBox="0 0 1000 190" role="img" aria-label="Çalgının sapı: dokunarak nota çalabilirsin"></svg>
+            <canvas id="dSerit" class="serit" aria-hidden="true"></canvas>
+            <div class="ilerle" aria-hidden="true"><i id="dIlerle"></i></div>
+            <div class="kontrol">
+              <button id="dCal" class="btn ana" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5v14l11-7z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><span>Çal</span></button>
+              <button id="dBasa" class="btn ghost" type="button">Başa sar</button>
+              <button id="dRastgele" class="btn ghost" type="button">Rastgele</button>
+              <button id="dDongu" class="tgl" type="button" aria-pressed="true">Döngü</button>
+              <button id="dSes" class="tgl" type="button" aria-pressed="false"><span>Ses açık</span></button>
+              <label class="hiz" for="dHiz">Hız <output id="dHizDeg">%100</output><input id="dHiz" type="range" min="50" max="150" step="10" value="100"></label>
+            </div>
+            <div class="kendin">
+              <p>Kendin çal: bu türküdeki notalar</p>
+              <div id="dPad" class="pads"></div>
+            </div>
+            <p id="dCalgiNot" class="calginot"></p>
+          </div>
+        </div>
+
+        <aside class="secici" data-reveal aria-label="Türkü listesi">
+          <div class="secust">
+            <label class="ara" for="dAra"><span>Türkü ya da çalgı ara</span><input id="dAra" type="search" placeholder="Örn. Sarı Gelin, ney" autocomplete="off"></label>
+            <div id="dFiltre" class="filtre" role="group" aria-label="Süzgeç"></div>
+            <p id="dSay" class="say"></p>
+          </div>
+          <div id="dListe" class="liste"></div>
+        </aside>
+      </div>
+      <p class="dnot" data-reveal>Demodaki ezgiler anonim türkülerin kulaktan, sadeleştirilmiş açılış bölümleridir. Uygulamadaki tam düzenlemeler değildir. Sesler tarayıcıda sentezlenir, kayıt kullanılmaz.</p>
+    </div>
+  </section>
+
   <section class="steps">
     <div class="in">
       <h2>Üç adımda nota nota video</h2>
@@ -112,6 +166,7 @@
       <h2>Sık sorulanlar</h2>
       <details><summary>Demo nasıl gelecek?</summary><p>Formu doldurunca indirme bağlantısı birkaç dakika içinde e-postana gelir. Gelmezse spam ya da gereksiz klasörüne bak.</p></details>
       <details><summary>Açık kaynak mı?</summary><p>Evet. Kodu GitHub'da herkese açık, MIT lisansıyla. İstersen katkı verebilir ya da GitHub Sponsors ile destek olabilirsin.</p></details>
+      <details><summary>Webdeki demo ne kadarını gösteriyor?</summary><p>Uygulamanın temel fikrini: notaların çalgının üstünde sırayla yanmasını, hız ayarını ve perdelere dokunarak çalmayı. Kendi ezgini yazmak ve dikey video görünümü uygulamada.</p></details>
       <details><summary>Hangi telefonlarda çalışacak?</summary><p>iPhone ve Android için hazırlanıyor. Formda telefonunu seçersen sana uygun indirme bağlantısını göndermemiz kolaylaşır.</p></details>
       <details><summary>Hangi saz düzenini kullanıyor?</summary><p>Bağlama düzeni: alt tel La, orta tel Sol, üst tel Re. Bir oktavda 17 perde, koma perdeleri dahil.</p></details>
       <details><summary>Kendi çaldığım ezgiyi girebilir miyim?</summary><p>Evet. Ezgiyi perdelere dokunarak kulaktan çıkarabilir ya da perde numaralarıyla yazabilirsin. Hızı ve kaç kez çalacağını da sen seçersin.</p></details>
@@ -140,5 +195,7 @@
 
 <script src="config.js"></script>
 <script src="app.js"></script>
+<script src="ezgiler.js"></script>
+<script src="demo.js"></script>
 </body>
 </html>
