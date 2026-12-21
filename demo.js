@@ -309,7 +309,7 @@ function sec(e, oto){
   const st=$('dSahneIc'); if (!AZ.matches && st.animate) st.animate([{opacity:.35},{opacity:1}], {duration:360, easing:'ease-out'});
   gorselCiz();
   const tek = [...new Set(e.c.notes.map(n=>n.p))].sort((a,b)=>a-b);
-  $('dPad').innerHTML = tek.map(p => { const b=notaBilgi(c,p); return `<button type="button" class="pad${b.koma?' koma':''}" data-p="${p}"><b>${b.y}</b><small>${kac(b.ad)}${b.koma?'*':''}</small></button>`; }).join('');
+  $('dPad').innerHTML = tek.map(p => { const b=notaBilgi(c,p); return `<button type="button" class="pad${b.koma?' koma':''}" data-p="${p}">${(c.tur==='kanun'||c.tur==='ney') ? `<b>${kac(b.ad)}${b.koma?'*':''}</b>` : `<b>${b.y}</b><small>${kac(b.ad)}${b.koma?'*':''}</small>`}</button>`; }).join('');
   $('dNota').textContent = '—'; $('dNotaEk').textContent = 'Çal\'a bas ya da sapa dokun'; $('dKoma').hidden = true;
   liste.querySelectorAll('.kart').forEach(k => k.setAttribute('aria-pressed', +k.dataset.i===e.i));
   seritCiz(0);
