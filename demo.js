@@ -319,7 +319,7 @@ $('dPad').addEventListener('click', e => { const b=e.target.closest('.pad'); if(
 $('dRastgele').addEventListener('click', () => { const g=[...liste.querySelectorAll('.kart')]; const h = g.length ? ezg[+g[Math.floor(Math.random()*g.length)].dataset.i] : ezg[Math.floor(Math.random()*ezg.length)]; sec(h, true); });
 
 /* ---------- Görünür olunca beliren öğeler ---------- */
-const reveal = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); reveal.unobserve(en.target); } }), { threshold:.15 });
+const reveal = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('gorundu'); reveal.unobserve(en.target); } }), { threshold:.15 });
 document.querySelectorAll('[data-reveal]').forEach(el => reveal.observe(el));
 document.addEventListener('visibilitychange', () => { if (document.hidden && calisiyor) dur(); });
 
